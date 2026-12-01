@@ -1,0 +1,34 @@
+# Virtual environments & dependencies
+backend/.venv/
+.venv/
+venv/
+frontend/node_modules/
+node_modules/
+
+# Local SQLite database
+backend/forwardgraph.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Frontend build output & logs
+frontend/dist/
+dist/
+*.log
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
